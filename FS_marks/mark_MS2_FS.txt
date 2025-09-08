@@ -1,0 +1,55 @@
+--------------------------------------------------------------------------------
+START
+--------------------------------------------------------------------------------
+Check script passed. Marking on 50%-100%
+--------------------------------------------------------------------------------
+Marking 'MS2'...
+Searching for test cases for: MS2
+7 test cases found for 'MS2' in '~/markcases'
+'assg_MS2' compiled successfully.
+
+Testing using '~/markcases/15_input.txt'...
+PPMCMP: 1.232344150543213
+Success: output is correct
+No memory leaks
+Giving full marks
+
+Testing using '~/markcases/14_input.txt'...
+PPMCMP: 0.777705192565918
+Success: output is correct
+No memory leaks
+Giving full marks
+
+Testing using '~/markcases/17_input.txt'...
+PPMCMP: 4.19035005569458
+Success: output is correct
+No memory leaks
+Giving full marks
+
+Testing using '~/markcases/16_input.txt'...
+PPMCMP: 1.608959674835205
+Success: output is correct
+No memory leaks
+Giving full marks
+
+Testing using '~/markcases/11_input.txt'...
+PPMCMP: 1.0346803665161133
+Success: output is correct
+No memory leaks
+Giving full marks
+
+Testing using '~/markcases/13_input.txt'...
+PPMCMP: 1.2080426216125488
+Success: output is correct
+No memory leaks
+Giving full marks
+
+Testing using '~/markcases/12_input.txt'...
+PPMCMP: 0.40119102597236633
+Success: output is correct
+No memory leaks
+Giving full marks
+--------------------------------------------------------------------------------
+END: Final grade: 7/7 = 100%
+--------------------------------------------------------------------------------
+
